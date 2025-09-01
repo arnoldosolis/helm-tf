@@ -1,9 +1,10 @@
 # Local .terraform directories
 .terraform/
 
+# Currently do not have a centralized place to store tf state
 # .tfstate files
-*.tfstate
-*.tfstate.*
+# *.tfstate
+# *.tfstate.*
 
 # Crash log files
 crash.log

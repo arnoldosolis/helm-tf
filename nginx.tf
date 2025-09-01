@@ -2,7 +2,7 @@ resource "helm_release" "nginx" {
   name       = "nginx"
   repository = "https://charts.bitnami.com/bitnami"
   chart      = "nginx"
-  namespace  = "nginx2"
+  namespace  = "nginx"
   wait = false
   create_namespace = "true"
 
