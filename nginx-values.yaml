@@ -1,0 +1,28 @@
+replicaCount: 1
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 32080   # The port you’ll use to access NGINX on the node
+
+ingress:
+  enabled: false
+
+resources:
+  limits:
+    cpu: 200m
+    memory: 256Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+
+persistence:
+  enabled: false
+
+# Optional: disable default server name warnings
+nginxServerBlock: |
+  server {
+      listen 80;
+      server_name _;
+      root /app;
+  }
